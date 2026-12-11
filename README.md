@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/abuzareal/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/abuzareal/Leetcode/tree/master/0027-remove-element) |
 | [0066-plus-one](https://github.com/abuzareal/Leetcode/tree/master/0066-plus-one) |
+| [0217-contains-duplicate](https://github.com/abuzareal/Leetcode/tree/master/0217-contains-duplicate) |
 | [1006-vowel-spellchecker](https://github.com/abuzareal/Leetcode/tree/master/1006-vowel-spellchecker) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/abuzareal/Leetcode/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [1478-maximum-number-of-events-that-can-be-attended](https://github.com/abuzareal/Leetcode/tree/master/1478-maximum-number-of-events-that-can-be-attended) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/abuzareal/Leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/abuzareal/Leetcode/tree/master/0013-roman-to-integer) |
 | [0166-fraction-to-recurring-decimal](https://github.com/abuzareal/Leetcode/tree/master/0166-fraction-to-recurring-decimal) |
+| [0217-contains-duplicate](https://github.com/abuzareal/Leetcode/tree/master/0217-contains-duplicate) |
 | [1006-vowel-spellchecker](https://github.com/abuzareal/Leetcode/tree/master/1006-vowel-spellchecker) |
 | [1264-maximum-number-of-words-you-can-type](https://github.com/abuzareal/Leetcode/tree/master/1264-maximum-number-of-words-you-can-type) |
 | [1510-find-lucky-integer-in-an-array](https://github.com/abuzareal/Leetcode/tree/master/1510-find-lucky-integer-in-an-array) |
@@ -115,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/abuzareal/Leetcode/tree/master/0217-contains-duplicate) |
 | [1478-maximum-number-of-events-that-can-be-attended](https://github.com/abuzareal/Leetcode/tree/master/1478-maximum-number-of-events-that-can-be-attended) |
 | [1851-maximum-number-of-events-that-can-be-attended-ii](https://github.com/abuzareal/Leetcode/tree/master/1851-maximum-number-of-events-that-can-be-attended-ii) |
 ## Heap (Priority Queue)
