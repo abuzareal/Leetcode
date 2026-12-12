@@ -1,9 +1,11 @@
 class Solution:
     def twoSum(self, nums: list[int], target: int) -> list[int]:
+        res = {}
         n = len(nums)
-        res = []
-        for i in range(0, n):
-            for j in range(i + 1, n):
-                if nums[i] + nums[j] == target:
-                    return [i, j]
-        return res
+        for i, n in enumerate(nums):
+            diff = target - n
+            if diff in res:
+                return[res[diff], i]
+            res[n] = i
+        return []
+        
