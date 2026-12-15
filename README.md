@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/abuzareal/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/abuzareal/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/abuzareal/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0881-boats-to-save-people](https://github.com/abuzareal/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1006-vowel-spellchecker](https://github.com/abuzareal/Leetcode/tree/master/1006-vowel-spellchecker) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/abuzareal/Leetcode/tree/master/1421-find-numbers-with-even-number-of-digits) |
 | [1478-maximum-number-of-events-that-can-be-attended](https://github.com/abuzareal/Leetcode/tree/master/1478-maximum-number-of-events-that-can-be-attended) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/abuzareal/Leetcode/tree/master/0125-valid-palindrome) |
 | [0165-compare-version-numbers](https://github.com/abuzareal/Leetcode/tree/master/0165-compare-version-numbers) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/abuzareal/Leetcode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0881-boats-to-save-people](https://github.com/abuzareal/Leetcode/tree/master/0881-boats-to-save-people) |
 ## Linked List
 |  |
 | ------- |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/abuzareal/Leetcode/tree/master/0011-container-with-most-water) |
+| [0881-boats-to-save-people](https://github.com/abuzareal/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1478-maximum-number-of-events-that-can-be-attended](https://github.com/abuzareal/Leetcode/tree/master/1478-maximum-number-of-events-that-can-be-attended) |
 ## Sorting
 |  |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/abuzareal/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/abuzareal/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/abuzareal/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0881-boats-to-save-people](https://github.com/abuzareal/Leetcode/tree/master/0881-boats-to-save-people) |
 | [1478-maximum-number-of-events-that-can-be-attended](https://github.com/abuzareal/Leetcode/tree/master/1478-maximum-number-of-events-that-can-be-attended) |
 | [1851-maximum-number-of-events-that-can-be-attended-ii](https://github.com/abuzareal/Leetcode/tree/master/1851-maximum-number-of-events-that-can-be-attended-ii) |
 ## Heap (Priority Queue)
@@ -201,4 +205,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/abuzareal/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/abuzareal/Leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
