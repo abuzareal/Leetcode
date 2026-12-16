@@ -1,9 +1,16 @@
 class Solution:
     def numRescueBoats(self, people: list[int], limit: int) -> int:
-        people.sort(reverse=True)
         i, j = 0, len(people) - 1
+        people.sort()
+        boats = 0
+
         while i <= j:
             if people[i] + people[j] <= limit:
+                boats += 1
+                i += 1
                 j -= 1
-            i += 1
-        return i
+            else:
+                j -= 1
+                boats += 1
+        
+        return boats
