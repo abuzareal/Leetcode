@@ -1,15 +1,8 @@
 class Solution:
     def groupAnagrams(self, strs: list[str]) -> list[list[str]]:
-        res = {}
-        ans = []
-        for word in strs:
-            self.checkAnagram(word, res)
-        
-        return list(res.values())
+        sorted_map = defaultdict(list)
+        for s in strs:
+            sorted_str = "".join(sorted(s))
+            sorted_map[sorted_str].append(s)
 
-    def checkAnagram(self, word: str, res: dict[str, list[str]]):
-        a = "".join(sorted(word))
-        if a in res:
-            res[a].append(word)
-        else:
-            res[a] = [word]
+        return list(sorted_map.values())
