@@ -1,26 +1,34 @@
 class Solution:
     def fourSum(self, nums: list[int], target: int) -> list[list[int]]:
-        nums.sort()
         res = []
-        for i in range(0, len(nums)-3):
+        n = len(nums)
+        nums.sort()
+
+        for i in range(n-3):
             if i > 0 and nums[i] == nums[i-1]:
                 continue
-            for j in range(i+1, len(nums)-2):
+            for j in range(i+1, n-2):
                 if j > i + 1 and nums[j] == nums[j-1]:
                     continue
-                k = j + 1
-                l = len(nums) - 1
-                while k < l:
-                    if nums[i] + nums[j] + nums[k] + nums[l] == target:
-                        res.append([nums[i], nums[j], nums[k], nums[l]])
-                        k += 1
-                        l -= 1
-                        while k < l and nums[k] == nums[k-1]:
-                            k += 1
-                        while l > k and nums[l] == nums[l+1]:
-                            l -= 1
-                    elif nums[i] + nums[j] + nums[k] + nums[l] < target:
-                        k += 1
+                l, r = j + 1, n - 1
+                while l < r:
+                    value = nums[i] + nums[j] + nums[l] + nums[r]
+
+                    if value == target:
+                        res.append([nums[i], nums[j], nums[l], nums[r]])
+                        l += 1
+                        r -= 1
+
+                        while l < r and nums[l] == nums[l-1]:
+                            l += 1
+                        
+                        while l < r and nums[r] == nums[r+1]:
+                            r -= 1
+                    
+                    elif value < target:
+                        l += 1
+
                     else:
-                        l -= 1
+                        r -= 1
+
         return res
