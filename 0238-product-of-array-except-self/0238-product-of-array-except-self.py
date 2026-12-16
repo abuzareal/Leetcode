@@ -1,23 +1,23 @@
 class Solution:
     def productExceptSelf(self, nums: list[int]) -> list[int]:
-        product, res, zero_count = 1, [], 0;
+        product, zeroes = 1, 0
+        res = [0] * len(nums)
         for n in nums:
-            if n != 0:
-                product = n * product
+            if n == 0:
+                zeroes += 1
             else:
-                zero_count += 1
+                product *= n
         
-        if zero_count > 1:
+        if zeroes > 1:
             return [0] * len(nums)
         
-        for i, n in enumerate(nums):
-            if zero_count:
-                if n != 0:
-                    curr = 0
-                else:
-                    curr = product
-                res.append(int(curr))
-            else:
-                res.append(int(product // n))
+        for i in range(len(nums)):
         
+            if zeroes:
+                if nums[i] == 0:
+                    res[i] = product
+                else:
+                    res[i] = 0
+            else:
+                res[i] = int(product / nums[i])
         return res
