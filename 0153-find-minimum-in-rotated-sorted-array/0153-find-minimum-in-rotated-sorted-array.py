@@ -1,20 +1,21 @@
 class Solution:
     def findMin(self, nums: list[int]) -> int:
-        i, j = 0, len(nums) - 1
-        res = float("inf")
+        l, r = 0, len(nums) - 1
+        res = nums[0]
 
-        while i <= j:
-            if nums[i] < nums[j]:
-                res = min(res, nums[i])
+        while l <= r:
+            m = l + (r - l) // 2
+            
+            if nums[l] <= nums[m] <= nums[r]:
+                res = min(res, nums[l])
                 break
 
-            mid = i + (j - i) // 2
-            res = min(res, nums[mid])
-
-            if nums[mid] >= nums[i]:
-                i = mid + 1
+            res = min(res, nums[m])
             
-            else:
-                j = mid - 1
+            if nums[l] >= nums[r]:
+                if nums[l] <= nums[m]:
+                    l = m + 1
+                else:
+                    r = m - 1
 
         return res
