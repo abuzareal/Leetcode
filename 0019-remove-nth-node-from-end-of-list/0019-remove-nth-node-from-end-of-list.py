@@ -1,22 +1,16 @@
 class Solution:
     def removeNthFromEnd(self, head: ListNode | None, n: int) -> ListNode | None:
-        N = 0
-        curr = head
+        dummy = ListNode(0, head)
+        left = dummy
+        right = head
 
-        while curr:
-            N += 1
-            curr = curr.next
+        while n > 0:
+            right = right.next
+            n -= 1
         
-        removeIndex = N - n
+        while right:
+            left = left.next
+            right = right.next
 
-        if removeIndex == 0:
-            return head.next
-        
-        curr = head
-        for i in range(N - 1):
-            if i+1 == removeIndex:
-                curr.next = curr.next.next
-                break
-            curr = curr.next
-        
-        return head
+        left.next = left.next.next
+        return dummy.next
