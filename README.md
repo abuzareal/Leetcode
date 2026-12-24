@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/abuzareal/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/abuzareal/Leetcode/tree/master/0238-product-of-array-except-self) |
 | [0347-top-k-frequent-elements](https://github.com/abuzareal/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0682-baseball-game](https://github.com/abuzareal/Leetcode/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/abuzareal/Leetcode/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/abuzareal/Leetcode/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/abuzareal/Leetcode/tree/master/0881-boats-to-save-people) |
@@ -209,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/abuzareal/Leetcode/tree/master/0682-baseball-game) |
 | [1929-concatenation-of-array](https://github.com/abuzareal/Leetcode/tree/master/1929-concatenation-of-array) |
 | [2058-concatenation-of-array](https://github.com/abuzareal/Leetcode/tree/master/2058-concatenation-of-array) |
 ## Stack
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/abuzareal/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/abuzareal/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/abuzareal/Leetcode/tree/master/0143-reorder-list) |
+| [0682-baseball-game](https://github.com/abuzareal/Leetcode/tree/master/0682-baseball-game) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/abuzareal/Leetcode/tree/master/2307-replace-non-coprime-numbers-in-array) |
 ## Number Theory
 |  |
